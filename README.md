@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Feedback App
 
 ## Project Overview
@@ -71,3 +72,6 @@ CLOUDINARY_URL=cloudinary_connection_string
 ## Commit History
 
 Please review the commit history for step-by-step debugging and feature addition transparency.
+=======
+# Student-Feedback-Application
+>>>>>>> 0be95e403a6b92210d642f940576a73adadc57d0
